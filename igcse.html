@@ -13,7 +13,6 @@
 <meta property="og:url" content="https://www.kaizenacademy.co.in/igcse.html"/>
 <meta property="og:image" content="https://www.kaizenacademy.co.in/logokaizennobg.png"/>
 <meta property="og:locale" content="en_IN"/>
-<link rel="stylesheet" href="styles.css"/>
 <style>
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;}
 .pillar-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;margin-top:2rem;}
@@ -24,7 +23,7 @@
 @media(max-width:768px){.about-grid{grid-template-columns:1fr;gap:2.5rem;}.pillar-grid{grid-template-columns:1fr;}}
 .subj-table{width:100%;border-collapse:collapse;margin-top:1.5rem;font-size:.9rem;}
 .subj-table th,.subj-table td{padding:.85rem 1rem;border-bottom:1px solid var(--border);text-align:left;}
-.subj-table th{color:var(--blue-deep);font-family:'Poppins',sans-serif;}
+.subj-table th{color:var(--blue-deep);font-family:var(--sans);}
 .faq-item{border-bottom:1px solid var(--border);}
 .faq-q{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 0;cursor:pointer;font-weight:600;color:var(--blue-deep);font-size:.95rem;gap:1rem;}
 .faq-q span{color:var(--gold);flex-shrink:0;font-size:1.2rem;transition:transform .3s;}
@@ -35,13 +34,14 @@
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you teach Cambridge IGCSE or Edexcel IGCSE?", "acceptedAnswer": {"@type": "Answer", "text": "Both. We coach students for Cambridge International (CAIE) IGCSE and Pearson Edexcel International GCSE. Teaching follows the exact syllabus and paper pattern of your child's board."}}, {"@type": "Question", "name": "Which IGCSE subjects do you teach?", "acceptedAnswer": {"@type": "Answer", "text": "Mathematics, Physics, Chemistry, Biology and English, for grades 7 to 10."}}, {"@type": "Question", "name": "Which grades do you take for IGCSE?", "acceptedAnswer": {"@type": "Answer", "text": "Grades 7 and 8 join our Ikigai batch to build strong foundations before the IGCSE years. Grades 9 and 10 join our Apex batch, which prepares students for the final IGCSE examinations."}}, {"@type": "Question", "name": "How do you prepare students for IGCSE exams?", "acceptedAnswer": {"@type": "Answer", "text": "Concept teaching first, then topic-wise practice with past papers and mark schemes, timed tests in exam conditions, and regular feedback to parents."}}, {"@type": "Question", "name": "Where are your IGCSE classes held?", "acceptedAnswer": {"@type": "Answer", "text": "At Kaizen Academy, 240 D Bawla Masjid Bldg, Shop No 5, Delisle Road, N.M. Joshi Marg, Lower Parel, Mumbai 400013 — convenient for families in Lower Parel, Worli, Prabhadevi, Parel and Dadar."}}, {"@type": "Question", "name": "How do I enrol?", "acceptedAnswer": {"@type": "Answer", "text": "Call or WhatsApp +91 77100 95966 (Mon–Sat, 9 AM–9 PM), or fill in the enquiry form on our contact page. We'll suggest the right batch after a short conversation about your child's school and board."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Course", "name": "IGCSE Coaching (Cambridge & Edexcel), Grades 7–10", "description": "IGCSE tuition for grades 7–10 in Lower Parel, Mumbai. Cambridge and Pearson Edexcel IGCSE Maths, Physics, Chemistry, Biology and English in small batches. Call +91 77100 95966.", "provider": {"@id": "https://www.kaizenacademy.co.in/#org", "@type": "EducationalOrganization", "name": "Kaizen Academy", "url": "https://www.kaizenacademy.co.in/"}, "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Onsite", "location": {"@type": "Place", "name": "Kaizen Academy", "address": "240 D Bawla Masjid Bldg, Shop No 5, Delisle Road, N.M. Joshi Marg, Lower Parel, Mumbai 400013"}}}</script>
+<link rel="stylesheet" href="styles.css"/>
 </head>
 <body>
 
 <nav class="navbar" id="navbar">
   <div class="nav-wrap">
     <a href="index.html" class="nav-logo">
-      <div class="logo-mark"><img src="logokaizennobg.png" alt="Kaizen Academy logo">
+      <div class="logo-mark"><img src="images/logo-kaizen.png" alt="Kaizen Academy logo">
 </div>
       <div class="logo-text"><span class="name">Kaizen Academy</span><span class="tagline">Excellence in Education</span></div>
     </a>
@@ -57,21 +57,20 @@
   </div>
 </nav>
 <div class="nav-drawer" id="navDrawer">
-  <a href="index.html">🎓 Academic Center</a>
-  <a href="activity.html">🎨 Activity Center</a>
-  <a href="mindvista.html">🌍 Mind Vista</a>
-  <a href="saksham.html">🏆 Saksham</a>
-  <a href="vision.html">⭐ Vision &amp; Mission</a>
-  <a href="contact.html">📞 Contact Us</a>
+  <a href="index.html">Academic Center</a>
+  <a href="activity.html">Activity Center</a>
+  <a href="mindvista.html">Mind Vista</a>
+  <a href="saksham.html">Saksham</a>
+  <a href="vision.html">Vision &amp; Mission</a>
+  <a href="contact.html">Contact Us</a>
 </div>
 
 <!-- HERO -->
 <section class="hero" style="min-height:60vh;">
   <div class="hero-bg"></div>
-  <div class="particles"></div>
   <div class="hero-content-wrap" style="grid-template-columns:1fr;padding:3rem 1.5rem;">
     <div class="hero-left" style="max-width:720px;">
-      <div class="hero-badge">🌍 Cambridge &amp; Edexcel · Grades 7–10</div>
+      <div class="hero-badge">Cambridge &amp; Edexcel · Grades 7–10</div>
       <h1 class="hero-title">IGCSE Coaching in <span class="gold-text">Lower Parel, Mumbai</span></h1>
       <p class="hero-desc">Small-batch IGCSE tuition in Mathematics, Physics, Chemistry, Biology and English — for Cambridge International and Pearson Edexcel students, taught to the exact syllabus and paper pattern of your child's board.</p>
       <div class="hero-actions">
@@ -91,9 +90,9 @@
       <h2 class="section-title">Built Around the <span class="accent">IGCSE Exam</span></h2>
     </div>
     <div class="card-grid-3">
-      <div class="card reveal d1"><div class="card-icon">📑</div><h3>Board-Specific Teaching</h3><p>Cambridge and Edexcel papers are different. We teach to your child's board, tier (Core/Extended or Foundation/Higher) and paper pattern.</p></div>
-      <div class="card reveal d2"><div class="card-icon">📝</div><h3>Past Papers &amp; Mark Schemes</h3><p>Topic-wise past-paper practice and timed tests, marked the way examiners mark — so students learn exactly what earns the marks.</p></div>
-      <div class="card reveal d3"><div class="card-icon">👩‍🏫</div><h3>Small Batches</h3><p>Individual attention, doubt-solving and regular progress updates for parents.</p></div>
+      <div class="card reveal d1"><div class="card-icon"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></svg></div><h3>Board-Specific Teaching</h3><p>Cambridge and Edexcel papers are different. We teach to your child's board, tier (Core/Extended or Foundation/Higher) and paper pattern.</p></div>
+      <div class="card reveal d2"><div class="card-icon"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div><h3>Past Papers &amp; Mark Schemes</h3><p>Topic-wise past-paper practice and timed tests, marked the way examiners mark — so students learn exactly what earns the marks.</p></div>
+      <div class="card reveal d3"><div class="card-icon"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></svg></div><h3>Small Batches</h3><p>Individual attention, doubt-solving and regular progress updates for parents.</p></div>
     </div>
   </div>
 </section>
@@ -128,8 +127,8 @@
       <h2 class="section-title">The Right Batch for <span class="accent">Every Stage</span></h2>
     </div>
     <div class="card-grid-3" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));">
-      <div class="card reveal d1"><div class="card-icon">🌱</div><h3>Ikigai · Grades 7–8</h3><p>Strong foundations in Maths, Science and English before the IGCSE years, so grade 9 starts with confidence.</p></div>
-      <div class="card reveal d2"><div class="card-icon">🏔️</div><h3>Apex · Grades 9–10</h3><p>Full IGCSE syllabus coverage, past-paper practice and exam technique for the final examinations.</p></div>
+      <div class="card reveal d1"><div class="card-icon"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20h10M12 20v-8M12 12C12 8 9 6 5 6c0 4 3 6 7 6ZM12 10c0-3 2-6 7-6 0 4-3 6-7 6Z"/></svg></div><h3>Ikigai · Grades 7–8</h3><p>Strong foundations in Maths, Science and English before the IGCSE years, so grade 9 starts with confidence.</p></div>
+      <div class="card reveal d2"><div class="card-icon"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 3 4 8 5-5 5 15H2Z"/></svg></div><h3>Apex · Grades 9–10</h3><p>Full IGCSE syllabus coverage, past-paper practice and exam technique for the final examinations.</p></div>
     </div>
   </div>
 </section>
@@ -144,43 +143,37 @@
     </div>
     <div id="faqList">
       <div class="faq-item reveal">
-        <div class="faq-q" onclick="toggleFaq(this)">
-          Do you teach Cambridge IGCSE or Edexcel IGCSE?
+        <div class="faq-q" onclick="toggleFaq(this)">Do you teach Cambridge IGCSE or Edexcel IGCSE?
           <span>+</span>
         </div>
         <div class="faq-a"><p>Both. We coach students for Cambridge International (CAIE) IGCSE and Pearson Edexcel International GCSE. Teaching follows the exact syllabus and paper pattern of your child's board.</p></div>
       </div>
       <div class="faq-item reveal">
-        <div class="faq-q" onclick="toggleFaq(this)">
-          Which IGCSE subjects do you teach?
+        <div class="faq-q" onclick="toggleFaq(this)">Which IGCSE subjects do you teach?
           <span>+</span>
         </div>
         <div class="faq-a"><p>Mathematics, Physics, Chemistry, Biology and English, for grades 7 to 10.</p></div>
       </div>
       <div class="faq-item reveal">
-        <div class="faq-q" onclick="toggleFaq(this)">
-          Which grades do you take for IGCSE?
+        <div class="faq-q" onclick="toggleFaq(this)">Which grades do you take for IGCSE?
           <span>+</span>
         </div>
         <div class="faq-a"><p>Grades 7 and 8 join our Ikigai batch to build strong foundations before the IGCSE years. Grades 9 and 10 join our Apex batch, which prepares students for the final IGCSE examinations.</p></div>
       </div>
       <div class="faq-item reveal">
-        <div class="faq-q" onclick="toggleFaq(this)">
-          How do you prepare students for IGCSE exams?
+        <div class="faq-q" onclick="toggleFaq(this)">How do you prepare students for IGCSE exams?
           <span>+</span>
         </div>
         <div class="faq-a"><p>Concept teaching first, then topic-wise practice with past papers and mark schemes, timed tests in exam conditions, and regular feedback to parents.</p></div>
       </div>
       <div class="faq-item reveal">
-        <div class="faq-q" onclick="toggleFaq(this)">
-          Where are your IGCSE classes held?
+        <div class="faq-q" onclick="toggleFaq(this)">Where are your IGCSE classes held?
           <span>+</span>
         </div>
         <div class="faq-a"><p>At Kaizen Academy, 240 D Bawla Masjid Bldg, Shop No 5, Delisle Road, N.M. Joshi Marg, Lower Parel, Mumbai 400013 — convenient for families in Lower Parel, Worli, Prabhadevi, Parel and Dadar.</p></div>
       </div>
       <div class="faq-item reveal">
-        <div class="faq-q" onclick="toggleFaq(this)">
-          How do I enrol?
+        <div class="faq-q" onclick="toggleFaq(this)">How do I enrol?
           <span>+</span>
         </div>
         <div class="faq-a"><p>Call or WhatsApp +91 77100 95966 (Mon–Sat, 9 AM–9 PM), or fill in the enquiry form on our contact page. We'll suggest the right batch after a short conversation about your child's school and board.</p></div>
@@ -195,7 +188,7 @@
     <h2 style="color:var(--white);margin-bottom:.8rem;">Find the Right IGCSE Batch for Your Child</h2>
     <p style="color:rgba(255,255,255,.7);max-width:480px;margin:0 auto 2rem;">Call or WhatsApp +91 77100 95966, Mon–Sat, 9 AM–9 PM.</p>
     <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
-      <a href="tel:+917710095966" class="btn btn-gold btn-lg">📞 Call Us</a>
+      <a href="tel:+917710095966" class="btn btn-gold btn-lg">Call Us</a>
       <a href="contact.html" class="btn btn-outline btn-lg">Enquiry Form →</a>
     </div>
   </div>
