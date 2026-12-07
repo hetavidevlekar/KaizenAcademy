@@ -67,20 +67,30 @@ function buildParticles() {
 }
 buildParticles();
 
-// Contact form
+// Contact form -> sends the enquiry to Kaizen's WhatsApp (no backend needed)
 const form = document.getElementById('inquiryForm');
 if (form) {
   form.addEventListener('submit', e => {
     e.preventDefault();
+    const v = id => (document.getElementById(id)?.value || '').trim();
+    if (!v('firstName') || !v('phone')) {
+      alert('Please enter your name and phone number.');
+      return;
+    }
+    const progs = [...document.querySelectorAll('#progSelect .prog-btn.active')].map(b => b.textContent.trim());
+    const lines = [
+      'New enquiry from kaizenacademy.co.in',
+      'Name: ' + v('firstName') + ' ' + v('lastName'),
+      'Phone: ' + v('phone'),
+      v('email') && 'Email: ' + v('email'),
+      v('grade') && 'Grade: ' + v('grade'),
+      v('board') && 'Board: ' + v('board'),
+      progs.length && 'Interested in: ' + progs.join(', '),
+      v('message') && 'Message: ' + v('message')
+    ].filter(Boolean);
+    window.open('https://wa.me/917710095966?text=' + encodeURIComponent(lines.join('\n')), '_blank');
     const btn = form.querySelector('button[type="submit"]');
-    btn.textContent = 'Message Sent! ✓';
-    btn.disabled = true;
-    btn.style.background = 'linear-gradient(135deg,#1a6b2a,#2d9e40)';
-    setTimeout(() => {
-      btn.textContent = 'Send Message';
-      btn.disabled = false;
-      btn.style.background = '';
-      form.reset();
-    }, 4000);
+    btn.textContent = 'Opening WhatsApp… tap Send there ✓';
+    setTimeout(() => { btn.textContent = 'Send Message →'; }, 6000);
   });
 }
